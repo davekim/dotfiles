@@ -76,8 +76,9 @@ export CLICOLOR=1
 # Homebrew must be on PATH before any brew-installed tools are referenced
 export PATH="/opt/homebrew/bin:$PATH"
 
-# Auto-attach to or create a persistent tmux session on every new terminal
-if [ -z "$TMUX" ]
+# Auto-attach to or create a persistent tmux session on every new terminal,
+# except in Rex, which is its own multiplexer
+if [ -z "$TMUX" ] && [ "$TERM_PROGRAM" != "rex" ]
 then
     tmux attach -t TMUX || tmux new -s TMUX
 fi

@@ -13,3 +13,9 @@ DOTFILES.each do |name|
   FileUtils.rm sym_link if File.symlink?(sym_link) || File.exist?(sym_link)
   FileUtils.ln_s filename, sym_link
 end
+
+# Rex reads its config from ~/.config/rex/init.lua rather than a home dotfile
+rex_link = File.join(home_dir, ".config", "rex", "init.lua")
+FileUtils.mkdir_p File.dirname(rex_link)
+FileUtils.rm rex_link if File.symlink?(rex_link) || File.exist?(rex_link)
+FileUtils.ln_s File.join(working_dir, "rex", "init.lua"), rex_link

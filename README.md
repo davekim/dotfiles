@@ -15,6 +15,7 @@ Configuration files
 | `zshrc` | Zsh config — prompt, git status, PATH, mise, uv |
 | `gitconfig` | Git aliases and settings (machine-specific identity lives in `gitconfig.local`) |
 | `tmux.conf` | Tmux status bar and key bindings |
+| `rex/init.lua` | Rex key bindings, ported from `tmux.conf` (linked to `~/.config/rex/init.lua`) |
 | `gitstatus.py` | Git status script used by the prompt |
 
 ## Installation
