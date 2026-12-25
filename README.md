@@ -16,6 +16,7 @@ Configuration files
 | `gitconfig` | Git aliases and settings (machine-specific identity lives in `gitconfig.local`) |
 | `tmux.conf` | Tmux status bar and key bindings |
 | `rex/init.lua` | Rex key bindings, ported from `tmux.conf` (linked to `~/.config/rex/init.lua`) |
+| `hooks/pre-commit` | Runs `rex config check` when `rex/init.lua` changes (enabled by `activate.rb`) |
 | `gitstatus.py` | Git status script used by the prompt |
 
 ## Installation

@@ -1,0 +1,5 @@
+#!/bin/sh
+# Check the Rex config when it's part of the commit
+git diff --cached --quiet -- rex/init.lua && exit 0
+command -v rex >/dev/null || exit 0
+REX_CONFIG="$PWD/rex/init.lua" rex config check

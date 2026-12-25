@@ -19,3 +19,6 @@ rex_link = File.join(home_dir, ".config", "rex", "init.lua")
 FileUtils.mkdir_p File.dirname(rex_link)
 FileUtils.rm rex_link if File.symlink?(rex_link) || File.exist?(rex_link)
 FileUtils.ln_s File.join(working_dir, "rex", "init.lua"), rex_link
+
+# Use the tracked git hooks in hooks/ (this repo only)
+system("git", "-C", working_dir, "config", "core.hooksPath", "hooks")
